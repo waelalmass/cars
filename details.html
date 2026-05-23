@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Details</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<div id="details"></div>
+
+<script>
+
+let selected=
+localStorage.getItem(
+"selectedCar"
+);
+
+document.getElementById(
+"details"
+).innerHTML=
+
+`
+
+<center>
+
+<h1>${selected}</h1>
+
+<p>Luxury sports car</p>
+
+<p>Engine: Powerful V8</p>
+
+<p>Speed: 300+ km/h</p>
+
+<p>Year:2024</p>
+
+<a href="index.html">
+
+<button>
+
+Back
+
+</button>
+
+</a>
+
+</center>
+
+`;
+
+</script>
+
+</body>
+
+</html>
